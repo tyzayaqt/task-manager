@@ -1,0 +1,3 @@
+DROP TABLE IF EXISTS task_categories CASCADE;
+DROP TABLE IF EXISTS categories CASCADE;
+
